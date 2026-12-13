@@ -1,0 +1,24 @@
+- id: q1
+  sporsmal: "Hva er fristen for innlevering av refleksjonsrapporten i IBE160?"
+  forventet_tema: "Innleveringsfrist og WISEflow"
+  kan_besvares: true
+
+- id: q2
+  sporsmal: "Hvilke KI-verktøy er tillatt å bruke i emnet IBE160, og hvordan skal de dokumenteres?"
+  forventet_tema: "Retningslinjer for bruk av KI og KI-erklæring"
+  kan_besvares: true
+
+- id: q3
+  sporsmal: "Hvordan setter jeg opp det virtuelle miljøet og installerer avhengigheter fra requirements.txt?"
+  forventet_tema: "Installasjon og oppsett av Python-miljø"
+  kan_besvares: true
+
+- id: q4
+  sporsmal: "Hva er RAG (Retrieval-Augmented Generation) og hvorfor brukes det i kursassistenten?"
+  forventet_tema: "Fagbegreper og arkitektur i IBE160"
+  kan_besvares: true
+
+- id: q5
+  sporsmal: "Hva blir været i Molde i morgen?"
+  forventet_tema: "Utenfor pensum – assistenten skal svare at den ikke har informasjon om dette"
+  kan_besvares: false
