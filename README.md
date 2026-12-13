@@ -35,3 +35,6 @@ Kopier `.env.example` til `.env` og legg inn din egen `ANTHROPIC_API_KEY`.
 .venv/bin/pytest                 # kjør testene
 .venv/bin/streamlit run app.py   # start appen
 ```
+## Refleksjonsrapport og evaluering
+- **Refleksjonsrapport:** Finnes i [`Reflection-report-G123.md`](Reflection-report-G123.md) og dekker arkitektur, utviklingsprosess, testing, etikk og bruk av KI-verktøy.
+- **Testdatasett for evaluering:** Finnes i [`eval/testset.yaml`](eval/testset.yaml) med testspørsmål for både besvarbare pensumspørsmål og spørsmål utenfor kunnskapsbasen (`kan_besvares: false`).
